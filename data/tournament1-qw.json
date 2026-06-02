@@ -1,0 +1,52 @@
+[
+    {
+        "question": "What does HTML stand for?",
+        "options": [
+            "HyperText Markup Language",
+            "HighText Machine Language",
+            "HyperTool Markup Language",
+            "High Transfer Markup Language"
+        ],
+        "answer": "HyperText Markup Language"
+    },
+    {
+        "question": "Which programming language is primarily used for web development?",
+        "options": [
+            "Python",
+            "JavaScript",
+            "C++",
+            "Ruby"
+        ],
+        "answer": "JavaScript"
+    },
+    {
+        "question": "What is the main function of DNS?",
+        "options": [
+            "To secure data packets",
+            "To translate domain names to IP addresses",
+            "To host web servers",
+            "To encrypt internet traffic"
+        ],
+        "answer": "To translate domain names to IP addresses"
+    },
+    {
+        "question": "Which of these is a version control system?",
+        "options": [
+            "Linux",
+            "MySQL",
+            "Git",
+            "Apache"
+        ],
+        "answer": "Git"
+    },
+    {
+        "question": "What does API stand for?",
+        "options": [
+            "Application Programming Interface",
+            "Application Process Integration",
+            "Automatic Protocol Interaction",
+            "Advanced Protocol Interface"
+        ],
+        "answer": "Application Programming Interface"
+    }
+]
